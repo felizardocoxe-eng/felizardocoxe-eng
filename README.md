@@ -1,8 +1,10 @@
 ![Profile Banner](./banner01.png)
 
-## Hi there 👋
+# 💻 Felizardo Coxe
 
-I'm a Telecommunications Engineer with 10+ years of experience in Networking and IT Infrastructure.
+**`Network & Cloud Engineering`**
+
+I'm a network Engineer with 10+ years of experience in Networking and IT Infrastructure.
 
 My professional background includes network infrastructure, core network operations, fiber optic deployments, and network troubleshooting.
 
