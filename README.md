@@ -1,1 +1,20 @@
 ![Profile Banner](./banner01.png)
+
+## Hi there 👋
+
+I'm a Telecommunications Engineer with 10+ years of experience in Networking and IT Infrastructure.
+
+My professional background includes network infrastructure, core network operations, fiber optic deployments, and network troubleshooting.
+
+Over the past two years, I have been expanding my expertise in Cloud Computing, focusing on Microsoft Azure, AWS, Google Cloud, Hybrid Infrastructure, Infrastructure as Code (IaC), AI integration, and automation.
+
+My goal is to design, deploy, and manage secure, scalable, and resilient hybrid infrastructure that addresses evolving technology demands, integrates AI capabilities, and leverages automation to streamline operations and solve complex business challenges.
+
+- 💻 Background: Telecommunications & Network Engineering
+- ☁️ Cloud Platforms: Microsoft Azure, AWS & Google Cloud
+- 🌐 Networking: Routing, Switching, VPN, DNS & DHCP
+- 🏗️ Infrastructure as Code: Terraform
+- 🐍 Programming & Automation: Python, Bash & PowerShell
+- 🔐 Security: Network Security & Cloud Security
+- 🌱 Currently learning: AWS, Google Cloud & Advanced Terraform
+- 🎯 Career Goal: Cloud Network Engineer / Cloud Architect
