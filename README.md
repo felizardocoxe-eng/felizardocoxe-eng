@@ -1,8 +1,8 @@
 <p align="center">
   <img
-    src="./banner02.png"
+    src="./banner01.png"
     width="100%"
-    height="110"
+    height="150"
     style="object-fit: cover;"
     alt="Profile Banner"
   />
