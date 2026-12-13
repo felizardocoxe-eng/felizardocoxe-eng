@@ -1,6 +1,14 @@
-![Profile Banner](./banner01.png)
+<p align="center">
+  <img
+    src="./banner02.png"
+    width="100%"
+    height="110"
+    style="object-fit: cover;"
+    alt="Profile Banner"
+  />
+</p>
 
-# 💻 Felizardo Coxe
+# 🌐 Felizardo Coxe
 
 **`Network & Cloud Engineering`**
 
