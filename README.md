@@ -10,7 +10,7 @@
 
 # 🌐 Felizardo Coxe
 
-**`Network & Cloud Engineering`**
+**` Cloud & Network Engineering`**
 
 I'm a network Engineer with 10+ years of experience in Networking and IT Infrastructure.
 
